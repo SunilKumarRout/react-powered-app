@@ -1,0 +1,339 @@
+/* 
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap');
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+  background: #ffffff;
+  color: #000000;
+  line-height: 1.6;
+}
+
+
+.app { max-width: 860px; margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+
+.site-header {
+  background: #ffffff;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid #e5e5e5;
+  margin-bottom: 2.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.site-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.site-header nav a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  padding: 0.4rem 0;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.15s;
+}
+
+.site-header nav a:hover {
+  border-bottom-color: #000000;
+}
+
+
+.main-content { display: flex; flex-direction: column; gap: 1.5rem; }
+
+
+.greeting {
+  background: #f6f6f6;
+  border-left: 4px solid #000000;
+  padding: 1.1rem 1.4rem;
+  border-radius: 0;
+  font-size: 1rem;
+  color: #000000;
+  font-weight: 500;
+}
+
+
+.current-year {
+  background: #ffffff;
+  border: 1.5px solid #e5e5e5;
+  border-radius: 0;
+  padding: 1.4rem 1.6rem;
+}
+
+.current-year p { margin-bottom: 0.4rem; color: #333333; font-size: 0.95rem; }
+
+.current-year strong {
+  color: #000000;
+  font-size: 1.3rem;
+  font-weight: 900;
+}
+
+.inline-example {
+  color: #aaaaaa;
+  font-size: 0.85rem;
+}
+
+.sites-section {
+  background: #ffffff;
+  border: 1.5px solid #e5e5e5;
+  padding: 1.8rem 1.8rem 1.4rem;
+}
+
+.sites-section h2 {
+  font-size: 0.72rem;
+  color: #000000;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 1.2rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1.5px solid #000000;
+}
+
+.sites-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.site-card {
+  background: #ffffff;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e5e5e5;
+  transition: background 0.15s;
+  cursor: pointer;
+}
+
+.site-card:last-child { border-bottom: none; }
+
+.site-card:hover { background: #f6f6f6; padding-left: 0.6rem; transition: padding 0.15s, background 0.15s; }
+
+.site-card a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.site-card a:hover { text-decoration: underline; }
+
+.site-card p {
+  margin-top: 0.2rem;
+  color: #6b6b6b;
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+.label {
+  font-weight: 600;
+  color: #000000;
+}
+
+.tag {
+  display: inline-block;
+  background: #000000;
+  color: #ffffff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+  border-radius: 2px;
+  margin-right: 0.5rem;
+} */
+
+
+/* ----------------------------------------------------------------------------- */
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Poppins', system-ui, sans-serif;
+  background: #f2f2f2;
+  color: #1c1c1c;
+  line-height: 1.5;
+}
+
+.app { max-width: 900px; margin: 0 auto; padding: 0 1.2rem 4rem; }
+
+
+.site-header {
+  background: #F8C902;
+  padding: 0.85rem 1.4rem;
+  margin-bottom: 2rem;
+  border-radius: 0 0 16px 16px;
+  box-shadow: 0 4px 16px rgba(248, 201, 2, 0.35);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.site-header::before {
+  content: '⚡';
+  font-size: 1.5rem;
+  margin-right: 0.3rem;
+}
+
+.site-header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.site-header nav a {
+  color: #1c1c1c;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  background: rgba(255,255,255,0.45);
+  padding: 0.38rem 1rem;
+  border-radius: 50px;
+  transition: background 0.18s, transform 0.15s;
+  display: inline-block;
+}
+
+.site-header nav a:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+}
+
+
+.main-content { display: flex; flex-direction: column; gap: 1.2rem; }
+
+
+.greeting {
+  background: #ffffff;
+  border-left: 5px solid #0C831F;
+  padding: 1.1rem 1.4rem;
+  border-radius: 14px;
+  font-size: 1rem;
+  color: #1c1c1c;
+  font-weight: 500;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.current-year {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.3rem 1.5rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.current-year p { color: #555555; font-size: 0.92rem; }
+
+.current-year strong {
+  color: #0C831F;
+  font-size: 1.6rem;
+  font-weight: 800;
+}
+
+.inline-example {
+  color: #aaaaaa;
+  font-size: 0.82rem;
+}
+
+.sites-section {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 1.5rem 1.5rem 1rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+}
+
+.sites-section h2 {
+  font-size: 1rem;
+  color: #1c1c1c;
+  font-weight: 800;
+  margin-bottom: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.sites-section h2::before {
+  content: '';
+  display: inline-block;
+  width: 5px;
+  height: 1.1rem;
+  background: #F8C902;
+  border-radius: 4px;
+}
+
+.sites-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.8rem;
+}
+
+.site-card {
+  background: #fafafa;
+  border-radius: 12px;
+  padding: 1rem 1.2rem;
+  border: 1.5px solid #f0f0f0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  transition: box-shadow 0.2s, transform 0.18s, border-color 0.2s;
+  cursor: pointer;
+}
+
+.site-card:hover {
+  box-shadow: 0 6px 22px rgba(248, 201, 2, 0.25);
+  transform: translateY(-2px);
+  border-color: #F8C902;
+}
+
+.site-card a {
+  color: #1c1c1c;
+  text-decoration: none;
+  font-size: 0.97rem;
+  font-weight: 700;
+}
+
+.site-card a:hover { color: #0C831F; }
+
+.site-card p {
+  color: #777777;
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+
+.label {
+  font-weight: 600;
+  color: #1c1c1c;
+}
+
+
+.tag {
+  display: inline-block;
+  background: #F8C902;
+  color: #1c1c1c;
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.18rem 0.55rem;
+  border-radius: 50px;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+}
